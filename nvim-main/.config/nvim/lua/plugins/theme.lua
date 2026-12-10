@@ -29,6 +29,15 @@ return {
     priority = 1000,
   },
   {
+    "thallada/farout.nvim",
+  },
+  {
+    "zitrocode/carvion.nvim",
+  },
+  {
+    "nyoom-engineering/oxocarbon.nvim",
+  },
+  {
     "rebelot/kanagawa.nvim",
   },
   {
@@ -41,7 +50,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "moonfly",
+      colorscheme = "farout-moon",
     },
   },
 }
